@@ -4,13 +4,19 @@ Writes a single line (at most 160 characters) naming Santa's backup
 reindeer, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt. Standard library only, deterministic, no network
 or model calls at run time.
+
+Rebuild angle: the incumbent glow joke (Dimmer at 40%) sat in a
+saturated field of nose-glow names. Custody leaps to a divorce
+custody schedule instead: Santa only gets him every other
+Christmas, and Rudolph loses the harness by midnight. The name
+lands in the first two words and the deadline is the final word.
 """
 
 import os
 
 LINE = (
-    "Meet Dimmer, Santa's backup for Rudolph: she glows at a tasteful "
-    "40%, bright enough to land, never enough to upstage him."
+    "Meet Custody, Santa's backup reindeer: Santa gets him every "
+    "other Christmas, and Rudolph surrenders the harness by midnight."
 )
 
 

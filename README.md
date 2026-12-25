@@ -8,6 +8,9 @@ Entry for make.fun's "Santa's Backup Reindeer: The One-Line Naming Contest"
 bounty: a small Python program that writes one funny line (at most 160
 characters) naming Santa's backup reindeer.
 
+Rebuild: Custody, on a divorce custody schedule — Santa gets him every
+other Christmas, and Rudolph surrenders the harness by midnight.
+
 ## Run
 
 ```sh
