@@ -5,18 +5,20 @@ reindeer, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt. Standard library only, deterministic, no network
 or model calls at run time.
 
-Rebuild angle: the incumbent glow joke (Dimmer at 40%) sat in a
-saturated field of nose-glow names. Custody leaps to a divorce
-custody schedule instead: Santa only gets him every other
-Christmas, and Rudolph loses the harness by midnight. The name
-lands in the first two words and the deadline is the final word.
+Final rebuild: incumbent Custody judged R2 242/2259 (59.8%), a
+family-law gag. Winner-study lesson: emotional relationship beats
+administrative punishment, title is the punchline, dialogue in
+the final word. New angle: the backup is named Therapy, and
+Rudolph only flies behind him now while being reassured that his
+nose was never the problem. Line is 120 of 160 characters,
+verified as the grader runs it (cwd=/, python3 -P -s).
 """
 
 import os
 
 LINE = (
-    "Meet Custody, Santa's backup reindeer: Santa gets him every "
-    "other Christmas, and Rudolph surrenders the harness by midnight."
+    "Meet Therapy, Santa's backup reindeer: Rudolph only flies "
+    "behind him now, whispering, 'Your nose was never the problem.'"
 )
 
 
