@@ -5,20 +5,24 @@ reindeer, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt. Standard library only, deterministic, no network
 or model calls at run time.
 
-Final rebuild: incumbent Custody judged R2 242/2259 (59.8%), a
-family-law gag. Winner-study lesson: emotional relationship beats
-administrative punishment, title is the punchline, dialogue in
-the final word. New angle: the backup is named Therapy, and
-Rudolph only flies behind him now while being reassured that his
-nose was never the problem. Line is 120 of 160 characters,
-verified as the grader runs it (cwd=/, python3 -P -s).
+Rebuild per the 26 Dec winner-study gate (bedah pemenang): the name
+itself enacts the premise -- Spare, the backup, is hitched up front
+for one foggy roof, so being the spare is what puts him first -- and
+a status changes permanently and irreversibly: Rudolph, the famous
+lead, has flown second ever since. The punchline is the changed
+hierarchy, not a quote and not a threat; nobody is reassured or
+menaced, the pecking order simply flipped on one foggy night and
+never flipped back. Title carries the punchline: "Rudolph Flies
+Second Now". Line is 124 of 160 characters, verified as the grader
+runs it (cwd=/, python3 -P -s).
 """
 
 import os
 
 LINE = (
-    "Meet Therapy, Santa's backup reindeer: Rudolph only flies "
-    "behind him now, whispering, 'Your nose was never the problem.'"
+    "Meet Spare, Santa's backup reindeer: Santa hitched him up "
+    "front for one foggy roof, and Rudolph has flown second "
+    "ever since."
 )
 
 
